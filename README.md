@@ -1,489 +1,285 @@
-<div dir="rtl">
+<div align="center">
 
-# 🎬 دانلودر دسکتاپ یوتیوب | YouTube Desktop Downloader
+# ▶️ YouTube Desktop Downloader
+### دانلودر دسکتاپ یوتیوب
 
-یک برنامه دسکتاپ فارسی و متن‌باز برای دریافت ویدیو و پلی‌لیست‌های YouTube با استفاده از Electron و موتور قدرتمند `yt-dlp`.
+**A fast, beautiful, Persian-first desktop app for downloading YouTube videos and playlists.**
+**یک برنامه دسکتاپ سریع، زیبا و فارسی برای دانلود ویدیو و پلی‌لیست یوتیوب.**
 
-<p align="center">
-  <a href="https://mahdimohammadi-dev.github.io/Youtube-Downloader/"><strong>🌐 مشاهده وب‌سایت و راهنمای پروژه</strong></a>
-  ·
-  <a href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader/releases"><strong>⬇️ دریافت نسخه‌ها</strong></a>
-  ·
-  <a href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader/issues"><strong>🐛 گزارش مشکل</strong></a>
-</p>
+![Electron](https://img.shields.io/badge/Electron-39-47848F?logo=electron&logoColor=white)
+![yt-dlp](https://img.shields.io/badge/engine-yt--dlp-FF0000?logo=youtube&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)
+![Platforms](https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+![RTL](https://img.shields.io/badge/UI-RTL%20%7C%20Dark%20%26%20Light-ff4d5e)
 
----
-
-## ✨ معرفی
-
-YouTube Downloader یک ابزار دسکتاپ است که فرایند دریافت ویدیو، صدا و پلی‌لیست را در یک رابط کاربری فارسی و راست‌چین ساده می‌کند. برنامه با Electron ساخته شده و برای استخراج اطلاعات و دانلود رسانه از `yt-dlp` استفاده می‌کند. `FFmpeg` نیز برای ادغام و پردازش جریان‌های صوتی و تصویری به کار می‌رود.
-
-**نکته:** این پروژه یک نرم‌افزار دسکتاپ است. GitHub Pages فقط وب‌سایت معرفی و مستندات آن را میزبانی می‌کند و محل اجرای برنامه Electron نیست.
-
-## 🚀 قابلیت‌ها
-
-| قابلیت | توضیحات |
-|---|---|
-| دریافت لینک | افزودن یک یا چند لینک، چسباندن لینک و پشتیبانی از Drag & Drop و تشخیص لینک کلیپ‌بورد |
-| پلی‌لیست | دریافت اطلاعات پلی‌لیست، جستجو، انتخاب بازه، انتخاب معکوس و دانلود همه یا موارد انتخاب‌شده |
-| مدیریت صف | نمایش وضعیت دانلودها، توقف و لغو، تلاش مجدد و نگهداری کارهای ناتمام پس از راه‌اندازی مجدد برنامه |
-| پیشرفت زنده | نمایش درصد پیشرفت، حجم، سرعت، زمان تخمینی باقی‌مانده و مرحله ادغام/پردازش |
-| انتخاب کیفیت | انتخاب کیفیت ویدیویی تا 4K و قالب خروجی MP4 یا MKV |
-| دانلود صوت | خروجی صوتی MP3، M4A یا Opus |
-| زیرنویس | دریافت زیرنویس دستی یا خودکار با فرمت SRT یا VTT |
-| کوکی‌ها | دریافت کوکی از مرورگر یا استفاده از فایل کوکی برای مدیریت محدودیت‌های دسترسی |
-| ادامه خودکار | مکث و تلاش مجدد خودکار صف با فاصله‌های افزایشی هنگام مواجهه با محدودیت‌های موقت |
-| تاریخچه | مشاهده دانلودهای قبلی، باز کردن محل ذخیره و دانلود مجدد |
-| تنظیمات | انتخاب پوشه ذخیره، کیفیت پیش‌فرض، تعداد دانلود هم‌زمان، فاصله درخواست‌ها و محدودیت سرعت |
-| ظاهر | رابط راست‌چین، فونت Vazirmatn و پوسته روشن، تاریک یا سیستمی |
-| اعلان‌ها | اعلان دسکتاپ و نمایش پیشرفت در Taskbar سیستم‌عامل |
-
-> رفتار دقیق هر قابلیت به نسخه فعلی برنامه، نسخه yt-dlp و محدودیت‌های سمت YouTube وابسته است. هیچ روشی نمی‌تواند دسترسی دائمی یا عبور همیشگی از محدودیت‌های YouTube را تضمین کند.
-
-## 🧰 فناوری‌ها
-
-- **Electron 39** — ساخت برنامه دسکتاپ چندسکویی
-- **Node.js 22+** — اجرای کد سمت برنامه
-- **yt-dlp** — استخراج اطلاعات و دانلود رسانه
-- **FFmpeg** — ادغام و پردازش صوت و تصویر
-- **HTML / CSS / JavaScript** — رابط کاربری
-- **Vazirmatn** — فونت فارسی
-- **electron-builder** — ساخت خروجی نصب و انتشار
-
-## 📦 پیش‌نیازها
-
-قبل از اجرای پروژه از سورس، موارد زیر را نصب کنید:
-
-1. **Node.js نسخه 22 یا بالاتر**  
-   دریافت از [nodejs.org](https://nodejs.org/)
-
-2. **yt-dlp**  
-   راهنمای رسمی: [github.com/yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
-
-3. **FFmpeg**  
-   وب‌سایت رسمی: [ffmpeg.org](https://ffmpeg.org/)
-
-برنامه باید بتواند فایل‌های اجرایی `yt-dlp` و `ffmpeg` را از متغیر محیطی `PATH` پیدا کند یا مسیر آن‌ها از بخش تنظیمات برنامه تعیین شده باشد.
-
-### نصب ابزارها در ویندوز
-
-در PowerShell یا Windows Terminal:
-
-```powershell
-winget install yt-dlp.yt-dlp
-winget install Gyan.FFmpeg.Shared
-```
-
-پس از نصب، یک ترمینال جدید باز کنید و صحت نصب را بررسی کنید:
-
-```powershell
-node -v
-npm -v
-yt-dlp --version
-ffmpeg -version
-```
-
-### نصب در macOS
-
-```bash
-brew install yt-dlp ffmpeg
-```
-
-### نصب در Ubuntu / Debian
-
-```bash
-sudo apt update
-sudo apt install ffmpeg
-python3 -m pip install --user -U yt-dlp
-```
-
-اگر دستور `yt-dlp` در ترمینال شناخته نشد، مسیر نصب آن را به `PATH` اضافه کنید یا مسیر کامل فایل اجرایی را در تنظیمات برنامه وارد کنید.
-
-## ▶️ اجرای پروژه از سورس
-
-### ۱. کلون کردن Repository
-
-```bash
-git clone https://github.com/MahdiMohammadi-dev/Youtube-Downloader.git
-```
-
-### ۲. ورود به پوشه اصلی
-
-```bash
-cd Youtube-Downloader
-```
-
-### ۳. نصب وابستگی‌ها
-
-```bash
-npm install
-```
-
-### ۴. اجرای برنامه
-
-```bash
-npm start
-```
-
-پس از اجرای دستور، پنجره برنامه Electron باز می‌شود.
-
-### دستورات کاربردی
-
-| دستور | کاربرد |
-|---|---|
-| `npm install` | نصب وابستگی‌های پروژه |
-| `npm start` | اجرای برنامه در حالت توسعه |
-| `npm run pack` | ساخت خروجی unpacked برای تست |
-| `npm run dist` | ساخت نصب‌کننده و خروجی قابل انتشار |
-
-خروجی‌های `electron-builder` در پوشه `release/` قرار می‌گیرند.
-
-## 🏗️ ساختار پروژه و توضیح فایل‌ها
-
-```text
-Youtube-Downloader/
-│
-├── .github/
-│   └── workflows/
-│       └── deploy-pages.yml
-│
-├── services/
-│   ├── cookieManager.js
-│   ├── downloadQueue.js
-│   ├── historyManager.js
-│   ├── settingsManager.js
-│   └── ytDlpService.js
-│
-├── src/
-│   ├── index.html
-│   ├── renderer.js
-│   └── styles.css
-│
-├── website/
-│   ├── public/
-│   └── src/
-│       ├── App.jsx
-│       ├── main.jsx
-│       └── styles.css
-│
-├── main.js
-├── preload.js
-├── package.json
-├── package-lock.json
-├── README.md
-└── LICENSE
-```
-
-### فایل‌های ریشه
-
-| فایل | مسئولیت |
-|---|---|
-| `main.js` | نقطه ورود Electron؛ ساخت پنجره، مدیریت چرخه عمر برنامه، IPC، اعلان‌ها، دسترسی به فایل‌ها و هماهنگی سرویس‌ها |
-| `preload.js` | ایجاد پل امن و محدود بین فرایند اصلی و رابط کاربری؛ APIهای مجاز از طریق `contextBridge` در اختیار Renderer قرار می‌گیرند |
-| `package.json` | مشخصات پروژه، وابستگی‌ها، اسکریپت‌های اجرا و تنظیمات `electron-builder` |
-| `package-lock.json` | ثبت نسخه دقیق وابستگی‌ها برای نصب تکرارپذیر |
-| `README.md` | مستندات، راه‌اندازی، ساختار و راهنمای عیب‌یابی |
-| `LICENSE` | مجوز استفاده و توزیع MIT |
-
-### پوشه `services/`
-
-| فایل | مسئولیت |
-|---|---|
-| `ytDlpService.js` | ارتباط با yt-dlp، دریافت اطلاعات و فرمت‌ها، مدیریت پارامترها و کوکی، خواندن خروجی فرایند و تشخیص خطا |
-| `downloadQueue.js` | زمان‌بندی و مدیریت صف، کنترل اجرای دانلودها، گزارش پیشرفت، تلاش مجدد و نگهداری وضعیت صف |
-| `cookieManager.js` | مدیریت فایل کوکی و آماده‌سازی آن برای استفاده موتور دانلود |
-| `settingsManager.js` | خواندن، اعتبارسنجی و ذخیره تنظیمات برنامه |
-| `historyManager.js` | نگهداری تاریخچه دانلودها و اطلاعات موردنیاز برای بازیابی صف |
-
-### پوشه `src/`
-
-| فایل | مسئولیت |
-|---|---|
-| `index.html` | ساختار HTML اولیه رابط کاربری |
-| `renderer.js` | منطق رابط کاربری، تعامل با API امن preload و به‌روزرسانی نمایش |
-| `styles.css` | استایل‌ها، چیدمان راست‌چین، پوسته روشن/تاریک و واکنش‌گرایی |
-
-### پوشه `website/`
-
-این پوشه وب‌سایت معرفی و مستندات است و از برنامه Electron مستقل نگهداری می‌شود.
-
-| فایل | مسئولیت |
-|---|---|
-| `website/src/App.jsx` | بخش‌های صفحه، قابلیت‌ها، راهنمای نصب، عیب‌یابی و FAQ |
-| `website/src/main.jsx` | نقطه ورود React و بارگذاری فونت و استایل |
-| `website/src/styles.css` | طراحی واکنش‌گرا، پوسته روشن/تاریک، انیمیشن‌ها و اجزای بصری |
-| `website/package.json` | وابستگی‌ها و اسکریپت‌های توسعه و Build سایت |
-| `website/vite.config.js` | تنظیم مسیر پایه برای انتشار در GitHub Pages |
-
-### گردش کلی اجرای برنامه
-
-1. Electron فایل `main.js` را اجرا می‌کند.
-2. فرایند اصلی پنجره برنامه را ایجاد و سرویس‌های موردنیاز را مقداردهی می‌کند.
-3. `preload.js` فقط APIهای مجاز را به Renderer ارائه می‌دهد.
-4. رابط کاربری درخواست‌های کاربر را از طریق پل امن ارسال می‌کند.
-5. سرویس صف، دانلودها را زمان‌بندی و وضعیت آن‌ها را مدیریت می‌کند.
-6. `ytDlpService.js` فرایند yt-dlp را اجرا و خروجی و پیشرفت را تحلیل می‌کند.
-7. FFmpeg در عملیات لازم، مانند ادغام جریان صوتی و تصویری، استفاده می‌شود.
-8. تاریخچه و وضعیت صف برای بازیابی بعدی نگهداری می‌شوند.
-
-## ⚙️ راهنمای کوکی و خطای بررسی ربات
-
-گاهی YouTube خطای زیر را نمایش می‌دهد:
-
-```text
-Sign in to confirm you're not a bot
-```
-
-این خطا می‌تواند به محدودیت درخواست‌ها، وضعیت حساب، IP، کوکی یا تغییرات سمت YouTube مربوط باشد.
-
-### روش پیشنهادی: کوکی مرورگر
-
-1. در مرورگر موردنظر وارد حساب YouTube شوید.
-2. در برنامه به تنظیمات بروید.
-3. بخش مربوط به رفع خطای بررسی ربات را باز کنید.
-4. گزینه دریافت کوکی از مرورگر را انتخاب کنید.
-5. مرورگر و در صورت نیاز پروفایل را مشخص کنید.
-6. با گزینه تست اتصال، وضعیت را بررسی کنید.
-
-**نکته ویندوز:** بعضی نسخه‌های Chrome، Edge و Brave ممکن است دیتابیس کوکی را قفل یا رمزنگاری کنند. مرورگر را کاملاً ببندید یا Firefox را امتحان کنید.
-
-### مکث و ادامه خودکار
-
-در صورت فعال بودن قابلیت مربوطه، برنامه می‌تواند هنگام مواجهه با محدودیت، صف را متوقف کند و پس از فاصله زمانی افزایشی دوباره تلاش کند. زمان استراحت، تعداد تلاش و فاصله درخواست‌ها از تنظیمات قابل کنترل هستند.
-
-### هشدار امنیتی کوکی
-
-کوکی مرورگر می‌تواند دسترسی حساب شما را فراهم کند و مانند رمز عبور باید محرمانه بماند:
-
-- فایل کوکی را در GitHub منتشر نکنید.
-- آن را برای افراد دیگر ارسال نکنید.
-- آن را در Issue یا Log عمومی قرار ندهید.
-- در صورت افشای ناخواسته، نشست‌های حساب خود را مدیریت و از حساب خارج شوید.
-
-## 🧹 به‌روزرسانی، پاک‌سازی و نصب مجدد yt-dlp و FFmpeg
-
-### ویندوز با winget
-
-برای به‌روزرسانی:
-
-```powershell
-winget upgrade yt-dlp.yt-dlp
-winget upgrade Gyan.FFmpeg.Shared
-```
-
-برای حذف:
-
-```powershell
-winget uninstall yt-dlp.yt-dlp
-winget uninstall Gyan.FFmpeg.Shared
-```
-
-برای نصب مجدد:
-
-```powershell
-winget install yt-dlp.yt-dlp
-winget install Gyan.FFmpeg.Shared
-```
-
-بعد از نصب مجدد، ترمینال جدید باز کنید و مسیرها را بررسی کنید:
-
-```powershell
-where.exe yt-dlp
-where.exe ffmpeg
-yt-dlp --version
-ffmpeg -version
-```
-
-اگر ابزارها با روش دیگری نصب شده‌اند، آن‌ها را از همان روش مدیریت کنید. قبل از حذف نسخه‌ای که به‌صورت دستی نصب شده، محل فایل اجرایی و تنظیمات مسیر برنامه را بررسی کنید.
-
-### macOS با Homebrew
-
-```bash
-brew update
-brew upgrade yt-dlp ffmpeg
-brew uninstall yt-dlp ffmpeg
-brew install yt-dlp ffmpeg
-```
-
-### Ubuntu / Debian
-
-```bash
-sudo apt update
-sudo apt upgrade ffmpeg
-python3 -m pip install --user -U yt-dlp
-```
-
-برای حذف نسخه نصب‌شده با pip:
-
-```bash
-python3 -m pip uninstall yt-dlp
-```
-
-سپس مطابق روش نصب سیستم خود دوباره نصب کنید.
-
-### نصب مجدد وابستگی‌های Node.js پروژه
-
-ابتدا در پوشه اصلی پروژه:
-
-```bash
-npm ci
-```
-
-`npm ci` وابستگی‌ها را بر اساس `package-lock.json` نصب می‌کند. اگر نصب تمیز لازم شد، پس از اطمینان از اینکه تغییر مهمی در فایل‌های محلی ندارید، پوشه `node_modules` را حذف و اجرا کنید:
-
-```bash
-npm install
-```
-
-فایل `package-lock.json` را بی‌دلیل حذف نکنید؛ این فایل برای نصب تکرارپذیر استفاده می‌شود.
-
-## 🩺 عیب‌یابی خطاهای متداول
-
-| خطا / نشانه | علت احتمالی | راهکار |
-|---|---|---|
-| `node is not recognized` | Node.js نصب نیست یا PATH به‌روز نشده | Node.js 22+ را نصب و ترمینال را دوباره باز کنید |
-| `npm is not recognized` | نصب یا PATH مربوط به Node.js مشکل دارد | نصب Node.js را Repair کنید و `node -v` را بررسی کنید |
-| `yt-dlp not found` | موتور دانلود در PATH نیست | نصب را بررسی یا مسیر فایل اجرایی را در تنظیمات وارد کنید |
-| `FFmpeg not found` | FFmpeg در PATH نیست | FFmpeg را نصب و `ffmpeg -version` را بررسی کنید |
-| `Sign in to confirm you're not a bot` | محدودیت یا نیاز به احراز هویت | کوکی تازه مرورگر، Firefox، استراحت و به‌روزرسانی yt-dlp |
-| `Could not copy cookie database` | فایل کوکی مرورگر قفل است | مرورگر را کاملاً ببندید یا Firefox را انتخاب کنید |
-| `HTTP Error 403` | محدودیت دسترسی یا تغییرات YouTube | yt-dlp را به‌روز کنید، کوکی را بررسی و بعداً دوباره تلاش کنید |
-| فرمت یا کیفیت موردنظر پیدا نمی‌شود | فرمت در دسترس نیست یا استخراج اطلاعات ناموفق است | اطلاعات ویدیو را دوباره دریافت و yt-dlp را به‌روز کنید |
-| فایل صوتی و تصویری ادغام نمی‌شود | FFmpeg پیدا نمی‌شود یا مسیر آن اشتباه است | مسیر FFmpeg را در تنظیمات موتور دانلود اصلاح کنید |
-| `npm install` شکست می‌خورد | نسخه Node.js، شبکه یا دسترسی پوشه | Node.js 22+، اتصال اینترنت و مجوز نوشتن را بررسی کنید |
-
-## 🌐 وب‌سایت پروژه و GitHub Pages
-
-وب‌سایت معرفی در مسیر `website/` قرار دارد و با React و Vite ساخته شده است.
-
-### اجرای محلی وب‌سایت
-
-```bash
-cd website
-npm install
-npm run dev
-```
-
-ساخت نسخه نهایی:
-
-```bash
-npm run build
-```
-
-پیش‌نمایش Build:
-
-```bash
-npm run preview
-```
-
-### انتشار در GitHub Pages
-
-Workflow زیر به‌صورت خودکار وب‌سایت را با هر Push مرتبط به شاخه `main` منتشر می‌کند:
-
-```text
-.github/workflows/deploy-pages.yml
-```
-
-برای فعال‌سازی:
-
-1. وارد Repository در GitHub شوید.
-2. به مسیر **Settings → Pages** بروید.
-3. در قسمت **Build and deployment**، گزینه **GitHub Actions** را به‌عنوان Source انتخاب کنید.
-4. فایل‌ها را به شاخه `main` Push کنید.
-5. از تب **Actions** اجرای Workflow را بررسی کنید.
-
-آدرس سایت:
-
-**https://mahdimohammadi-dev.github.io/Youtube-Downloader/**
-
-اگر نام Repository یا نام کاربری GitHub تغییر کرد، مقدار `base` در `website/vite.config.js` و آدرس‌های README را نیز اصلاح کنید.
-
-## 🔐 حریم خصوصی
-
-- پردازش دانلود در سیستم خود کاربر انجام می‌شود.
-- برنامه برای اجرای اصلی دانلود به سرور اختصاصی این پروژه متکی نیست.
-- کوکی‌ها و اطلاعات نشست باید محرمانه نگهداری شوند.
-- فایل‌های محرمانه، کوکی و اطلاعات شخصی را Commit نکنید.
-- Renderer از پل preload برای دسترسی کنترل‌شده به قابلیت‌های فرایند اصلی استفاده می‌کند.
-
-## ⚖️ استفاده مسئولانه
-
-این پروژه برای استفاده شخصی و مجاز ارائه شده است. فقط محتوایی را دانلود کنید که مالک آن هستید، مجوز دریافت آن را دارید یا دانلود آن طبق قوانین محل استفاده شما مجاز است. مسئولیت رعایت قوانین کپی‌رایت و شرایط استفاده YouTube بر عهده کاربر است.
-
-## 📄 مجوز
-
-این پروژه تحت مجوز **MIT** منتشر شده است. برای جزئیات فایل [`LICENSE`](./LICENSE) را ببینید.
-
-## 🤝 مشارکت
-
-برای گزارش خطا، پیشنهاد قابلیت یا مشارکت در توسعه:
-
-1. ابتدا Issueهای باز را بررسی کنید.
-2. یک Issue با توضیح دقیق مشکل یا پیشنهاد ثبت کنید.
-3. در صورت ارسال Pull Request، تغییرات را کوچک و قابل بررسی نگه دارید.
-
----
-
-ساخته‌شده با ❤️ و Electron، Node.js و yt-dlp
+[English](#-english) · [فارسی](#-فارسی)
 
 </div>
 
 ---
 
-<div dir="ltr">
+> ⚖️ **Use responsibly / مسئولانه استفاده کنید**
+> Only download content you own or have permission to download, and respect YouTube's Terms of Service and copyright law.
+> فقط محتوایی را دانلود کنید که مالک آن هستید یا اجازه دانلودش را دارید و قوانین یوتیوب و کپی‌رایت را رعایت کنید.
 
-## English
+---
 
-A Persian-first desktop application for downloading YouTube videos and playlists. Built with Electron and powered by `yt-dlp`, with FFmpeg for media processing.
+# 🇬🇧 English
 
-### Quick start
+## ✨ Highlights
 
-Requirements: Node.js 22+, yt-dlp and FFmpeg available in `PATH` or configured in the app settings.
+| | Feature |
+|---|---|
+| 🛡️ | **Automatic cookies from your browser**: fixes the *"Sign in to confirm you're not a bot"* error without manual cookie exports |
+| ⏯️ | **Auto-resume after a block**: the queue pauses, counts down, and continues by itself with fresh cookies |
+| 📋 | **Smart input**: paste several links at once, drag & drop a link, clipboard detection |
+| 🎞️ | **Playlists made easy**: search, range selection, invert selection, a separate folder per playlist |
+| 🎚️ | **Your format**: video or audio-only (MP3 / M4A / Opus), up to 4K, MP4 or MKV, embedded metadata and cover art |
+| 📊 | **Accurate progress**: size, speed, ETA and a merge/processing stage |
+| 💾 | **Resumable queue**: unfinished items survive an app restart; partial files continue from the `.part` file |
+| 🕘 | **History**: reveal file in folder, download again |
+| 🔔 | **Native touches**: desktop notifications and taskbar progress |
+| 🌗 | **Dark & light themes**, RTL-first layout, Vazirmatn font |
+| 🔤 | **Subtitles** per video (manual or auto-generated, SRT / VTT) |
+
+## 🚀 Getting Started
+
+### Requirements
+
+- **Node.js 22+**
+- **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** and **[FFmpeg](https://ffmpeg.org/)** available in your `PATH` (or set their paths in *Settings*)
+
+<details>
+<summary>Install yt-dlp and FFmpeg</summary>
 
 ```bash
-git clone https://github.com/MahdiMohammadi-dev/Youtube-Downloader.git
-cd Youtube-Downloader
+# Windows
+winget install yt-dlp.yt-dlp
+winget install Gyan.FFmpeg.Shared
+
+# macOS
+brew install yt-dlp ffmpeg
+
+# Linux
+sudo apt install ffmpeg
+python3 -m pip install --user -U yt-dlp
+```
+
+</details>
+
+### Run
+
+```bash
 npm install
 npm start
 ```
 
-### Build
+### Build an installer
 
 ```bash
-npm run pack
-npm run dist
+npm run dist     # Windows: NSIS + portable · macOS: dmg + zip · Linux: AppImage + deb
+npm run pack     # unpacked build for quick testing
 ```
 
-Build output is written to `release/`.
+Output goes to the `release/` folder.
 
-### Main features
+## 🛡️ Fixing the "you're a bot" error
 
-- Single video and playlist metadata
-- Playlist search, range selection, invert selection and per-playlist folders
-- Video up to 4K; MP4 / MKV
-- Audio-only output: MP3 / M4A / Opus
-- Subtitles: manual or auto-generated, SRT / VTT
-- Live progress, size, speed, ETA and merge stage
-- Persistent download queue and retry/resume support
-- Browser/file cookies and automatic cool-down attempts
-- Download history, desktop notifications and taskbar progress
-- RTL Persian interface, Vazirmatn font and light/dark themes
+YouTube invalidates exported cookie files quickly, which is why downloads stop after a few files. This app handles it in three layers:
 
-### Website
+1. **Cookies from your browser (recommended)**
+   *Settings → Fix the bot check → From browser*. Fresh cookies are read on every download. Use **Test connection** to verify.
+   - Be signed in to YouTube in the selected browser.
+   - **Firefox** is the most reliable. On Windows, recent Chrome / Edge / Brave lock or encrypt their cookie database; close the browser completely or switch to Firefox if you see an error.
+2. **Automatic cool-down & resume**
+   If YouTube still throttles you, the queue pauses and resumes by itself after 2 → 4 → 8 … minutes (configurable), using fresh cookies.
+3. **Gentler pacing**
+   Delays between requests, random gaps between files, and a single download at a time by default.
 
-The documentation website lives in `website/` and is deployed to GitHub Pages through `.github/workflows/deploy-pages.yml`.
+> No method can *guarantee* that YouTube will never throttle you, but this combination makes it rare and self-healing. If it still happens: update yt-dlp from *Settings → Engine*, wait a few minutes, and open YouTube once in your browser.
+
+## ⚙️ Settings overview
+
+| Area | Options |
+|---|---|
+| **Cookies & blocks** | Source (browser / file / none), browser and profile, auto-resume, cool-down minutes, max attempts, request sleep |
+| **Download** | Folder, default mode, quality, container, audio format, numbering, playlist folders, metadata, cover art |
+| **Performance** | Parallel downloads (1–3), connections per file, delay range between files, rate limit (e.g. `2M`) |
+| **Appearance** | Dark / light / system, notifications, clipboard detection |
+| **Engine** | yt-dlp version & update, FFmpeg status and custom path |
+
+## 🧱 Project structure
+
+```text
+main.js                  Electron main process, IPC, notifications, taskbar progress
+preload.js               Safe bridge exposed to the renderer
+services/
+  ytDlpService.js        yt-dlp wrapper: info, formats, cookies, progress parsing, error classification
+  downloadQueue.js       Scheduler, auto-resume after blocks, throttled progress, persistence
+  settingsManager.js     Validated settings
+  cookieManager.js       Cookie file import (Netscape / JSON)
+  historyManager.js      Download history and saved queue
+src/
+  index.html  styles.css  renderer.js
+```
+
+## 🔒 Privacy & security
+
+- Everything runs locally; no analytics, no servers.
+- Cookies are like passwords: never share them or commit them to Git.
+- The renderer runs sandboxed with `contextIsolation` and a strict Content-Security-Policy.
+
+## 🩺 Troubleshooting
+
+| Problem | Try this |
+|---|---|
+| *yt-dlp not found* | Install it, or set the path in *Settings → Engine* |
+| *FFmpeg not found* | Install it, or choose its path in *Settings → Engine* |
+| Bot check keeps coming back | Enable **From browser** cookies, use Firefox, update yt-dlp, raise the cool-down |
+| *Could not copy cookie database* | Close the browser completely or switch to Firefox |
+| Sudden 403 / format errors | Update yt-dlp from *Settings → Engine* |
+
+---
+
+<div dir="rtl" align="right">
+
+# 🇮🇷 فارسی
+
+## ✨ ویژگی‌ها
+
+| | قابلیت |
+|---|---|
+| 🛡️ | **کوکی خودکار از مرورگر**: رفع خطای «ربات هستید؟» بدون export دستی کوکی |
+| ⏯️ | **ادامه خودکار بعد از بلاک**: صف متوقف می‌شود، شمارش معکوس نشان می‌دهد و خودش با کوکی تازه ادامه می‌دهد |
+| 📋 | **ورودی هوشمند**: چند لینک هم‌زمان، کشیدن‌ورها‌کردن لینک و تشخیص لینک در کلیپ‌بورد |
+| 🎞️ | **پلی‌لیست راحت**: جستجو، انتخاب بازه، معکوس‌کردن انتخاب و پوشه جدا برای هر پلی‌لیست |
+| 🎚️ | **فرمت دلخواه**: ویدیو یا فقط صدا (MP3 / M4A / Opus)، تا 4K، قالب MP4 یا MKV، درج متادیتا و کاور |
+| 📊 | **پیشرفت دقیق**: حجم، سرعت، زمان باقی‌مانده و مرحله ترکیب/پردازش |
+| 💾 | **صف ماندگار**: موارد ناتمام بعد از بستن برنامه می‌مانند و فایل نیمه‌کاره از همان `.part` ادامه می‌یابد |
+| 🕘 | **تاریخچه**: نمایش فایل در پوشه و دانلود دوباره |
+| 🔔 | **امکانات سیستم‌عامل**: اعلان دسکتاپ و نوار پیشرفت در Taskbar |
+| 🌗 | **پوسته تیره و روشن**، چیدمان راست‌به‌چپ و فونت وزیرمتن |
+| 🔤 | **زیرنویس** برای هر ویدیو (دستی یا خودکار، SRT / VTT) |
+
+## 🚀 شروع سریع
+
+### پیش‌نیازها
+
+- **Node.js نسخه ۲۲ یا بالاتر**
+- **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** و **[FFmpeg](https://ffmpeg.org/)** در `PATH` (یا مسیر آن‌ها را در بخش *تنظیمات* بدهید)
+
+<details>
+<summary>نصب yt-dlp و FFmpeg</summary>
+
+<div dir="ltr" align="left">
 
 ```bash
-cd website
+# Windows
+winget install yt-dlp.yt-dlp
+winget install Gyan.FFmpeg.Shared
+
+# macOS
+brew install yt-dlp ffmpeg
+
+# Linux
+sudo apt install ffmpeg
+python3 -m pip install --user -U yt-dlp
+```
+
+</div>
+
+</details>
+
+### اجرا
+
+<div dir="ltr" align="left">
+
+```bash
 npm install
-npm run dev
-npm run build
+npm start
 ```
 
-### License
+</div>
 
-MIT. See [LICENSE](./LICENSE).
+### ساخت نصب‌کننده
 
-Only download content you own or have permission to download. Respect YouTube's Terms of Service and applicable copyright laws.
+<div dir="ltr" align="left">
+
+```bash
+npm run dist     # ویندوز: NSIS و Portable · مک: dmg و zip · لینوکس: AppImage و deb
+npm run pack     # ساخت بدون بسته‌بندی برای تست سریع
+```
+
+</div>
+
+خروجی در پوشه `release/` قرار می‌گیرد.
+
+## 🛡️ رفع خطای «ربات هستید؟»
+
+یوتیوب فایل‌های کوکیِ export‌شده را خیلی زود باطل می‌کند؛ برای همین بعد از چند فایل دانلود متوقف می‌شود. این برنامه مشکل را در سه لایه حل می‌کند:
+
+1. **کوکی از مرورگر (پیشنهادی)**
+   مسیر: *تنظیمات ← رفع خطای «ربات هستید؟» ← از مرورگر*. در هر دانلود، کوکی تازه خوانده می‌شود. با دکمه **تست اتصال** درستی آن را بررسی کنید.
+   - در مرورگر انتخاب‌شده باید وارد یوتیوب شده باشید.
+   - **Firefox** مطمئن‌ترین گزینه است. روی ویندوز، نسخه‌های جدید Chrome / Edge / Brave دیتابیس کوکی را قفل یا رمزنگاری می‌کنند؛ اگر خطا دیدید مرورگر را کامل ببندید یا Firefox را انتخاب کنید.
+2. **استراحت و ادامه خودکار**
+   اگر یوتیوب باز هم محدود کرد، صف متوقف می‌شود و بعد از ۲ ← ۴ ← ۸ … دقیقه (قابل‌تنظیم) با کوکی تازه خودکار ادامه می‌دهد.
+3. **سرعت آرام‌تر**
+   مکث بین درخواست‌ها، فاصله تصادفی بین فایل‌ها و یک دانلود هم‌زمان به‌صورت پیش‌فرض.
+
+> هیچ روشی نمی‌تواند *تضمین* کند که یوتیوب هرگز محدودیت نگذارد؛ اما این ترکیب، مشکل را کمیاب و خودترمیم می‌کند. اگر باز هم رخ داد: yt-dlp را از *تنظیمات ← موتور دانلود* به‌روز کنید، چند دقیقه صبر کنید و یک‌بار یوتیوب را در مرورگرتان باز کنید.
+
+## ⚙️ مرور تنظیمات
+
+| بخش | گزینه‌ها |
+|---|---|
+| **کوکی و محدودیت** | منبع (مرورگر / فایل / بدون کوکی)، مرورگر و پروفایل، ادامه خودکار، دقیقه‌های استراحت، حداکثر تلاش، مکث بین درخواست‌ها |
+| **دانلود** | پوشه، خروجی پیش‌فرض، کیفیت، قالب، فرمت صدا، شماره‌گذاری، پوشه پلی‌لیست، متادیتا، کاور |
+| **سرعت و عملکرد** | دانلود هم‌زمان (۱ تا ۳)، اتصال موازی برای هر فایل، بازه فاصله بین فایل‌ها، محدودیت سرعت (مثلاً `2M`) |
+| **ظاهر** | تیره / روشن / سیستم، اعلان‌ها، تشخیص کلیپ‌بورد |
+| **موتور دانلود** | نسخه و به‌روزرسانی yt-dlp، وضعیت و مسیر FFmpeg |
+
+## 🧱 ساختار پروژه
+
+<div dir="ltr" align="left">
+
+```text
+main.js                  Electron main process, IPC, notifications, taskbar progress
+preload.js               Safe bridge exposed to the renderer
+services/
+  ytDlpService.js        yt-dlp wrapper: info, formats, cookies, progress parsing, error classification
+  downloadQueue.js       Scheduler, auto-resume after blocks, throttled progress, persistence
+  settingsManager.js     Validated settings
+  cookieManager.js       Cookie file import (Netscape / JSON)
+  historyManager.js      Download history and saved queue
+src/
+  index.html  styles.css  renderer.js
+```
+
+</div>
+
+## 🔒 حریم خصوصی و امنیت
+
+- همه‌چیز روی سیستم خودتان اجرا می‌شود؛ بدون ردیاب و بدون سرور.
+- کوکی‌ها مثل رمز عبور هستند؛ آن‌ها را به کسی ندهید و در Git قرار ندهید.
+- رابط کاربری در محیط ایزوله (`sandbox` و `contextIsolation`) و با Content-Security-Policy سخت‌گیرانه اجرا می‌شود.
+
+## 🩺 عیب‌یابی
+
+| مشکل | راه‌حل |
+|---|---|
+| *yt-dlp پیدا نشد* | آن را نصب کنید یا مسیرش را در *تنظیمات ← موتور دانلود* بدهید |
+| *FFmpeg پیدا نشد* | آن را نصب کنید یا مسیرش را در *تنظیمات ← موتور دانلود* انتخاب کنید |
+| خطای ربات مدام برمی‌گردد | کوکی **از مرورگر** را فعال کنید، Firefox را امتحان کنید، yt-dlp را به‌روز کنید و استراحت را بیشتر کنید |
+| *Could not copy cookie database* | مرورگر را کامل ببندید یا به Firefox تغییر دهید |
+| خطای ناگهانی 403 یا فرمت | yt-dlp را از *تنظیمات ← موتور دانلود* به‌روز کنید |
+
+</div>
+
+---
+
+<div align="center">
+
+Made with ❤️ using Electron + yt-dlp · ساخته‌شده با ❤️ و Electron + yt-dlp
 
 </div>
