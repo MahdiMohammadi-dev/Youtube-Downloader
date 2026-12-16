@@ -1,112 +1,807 @@
 <!doctype html>
 <html lang="fa" dir="rtl" data-theme="dark">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090d18">
-  <meta name="description" content="YouTube Downloader؛ دانلودر دسکتاپ یوتیوب با مدیریت پلی‌لیست، صف هوشمند، کیفیت 4K و رابط فارسی.">
-  <title>YouTube Downloader | دانلودر دسکتاپ یوتیوب</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
-  <script defer src="./script.js"></script>
-</head>
-<body>
-<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-<header class="site-header">
-  <a class="brand" href="#top"><span class="brand-mark">↓</span><span><b>YouTube Downloader</b><small>دانلودر دسکتاپ یوتیوب</small></span></a>
-  <button class="mobile-menu icon-button" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false">☰</button>
-  <nav class="nav-links" id="mainNav">
-    <a href="#features">قابلیت‌ها</a><a href="#onboarding">شروع سریع</a><a href="#tools">ابزارهای موردنیاز</a><a href="#troubleshooting">عیب‌یابی</a><a href="#faq">سؤالات متداول</a>
-  </nav>
-  <div class="header-actions"><button class="icon-button" id="themeToggle" aria-label="تغییر پوسته">☀</button><a class="github-button" href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader" target="_blank" rel="noopener">⌘ مشاهده سورس</a></div>
-</header>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="theme-color" content="#090d18" />
+		<meta
+			name="description"
+			content="YouTube Downloader؛ دانلودر دسکتاپ یوتیوب با مدیریت پلی‌لیست، صف هوشمند، کیفیت 4K و رابط فارسی."
+		/>
+		<title>YouTube Downloader | دانلودر دسکتاپ یوتیوب</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./styles.css" />
+		<script defer src="./script.js"></script>
+	</head>
+	<body>
+		<div class="ambient ambient-one"></div>
+		<div class="ambient ambient-two"></div>
+		<header class="site-header">
+			<a class="brand" href="#top"
+				><span class="brand-mark">↓</span
+				><span
+					><b>YouTube Downloader</b
+					><small>دانلودر دسکتاپ یوتیوب</small></span
+				></a
+			>
+			<button
+				class="mobile-menu icon-button"
+				id="menuToggle"
+				aria-label="باز کردن منو"
+				aria-controls="mainNav"
+				aria-expanded="false"
+				type="button"
+			>
+				☰
+			</button>
+			<nav class="nav-links" id="mainNav">
+				<a href="#features">قابلیت‌ها</a
+				><a href="#onboarding">شروع سریع</a
+				><a href="#tools">ابزارهای موردنیاز</a
+				><a href="#troubleshooting">عیب‌یابی</a
+				><a href="#faq">سؤالات متداول</a>
+			</nav>
+			<div class="header-actions">
+				<button
+					class="icon-button"
+					id="themeToggle"
+					aria-label="تغییر پوسته"
+				>
+					☀</button
+				><a
+					class="github-button"
+					href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader"
+					target="_blank"
+					rel="noopener"
+					>⌘ مشاهده سورس</a
+				>
+			</div>
+		</header>
 
-<main id="top">
-<section class="hero section-wrap">
-  <div class="hero-copy reveal">
-    <div class="eyebrow"><span class="pulse-dot"></span> متن‌باز · دسکتاپ · فارسی‌محور</div>
-    <h1>دانلود ویدیوها،<br><span class="gradient-text">بدون دردسر اضافه.</span></h1>
-    <p class="hero-description">یک دانلودر دسکتاپ برای YouTube؛ از یک ویدیو تا یک پلی‌لیست کامل. صف هوشمند، کنترل کیفیت، زیرنویس و تنظیمات حرفه‌ای، در یک رابط فارسی و ساده.</p>
-    <div class="hero-actions"><a class="primary-button" href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader/releases" target="_blank" rel="noopener">↓ دریافت نسخه‌ها <span>←</span></a><a class="secondary-button" href="#onboarding">⌘ اجرا از سورس</a></div>
-    <div class="hero-meta"><span>♢ اجرای محلی</span><span>⌘ متن‌باز</span><span>✦ رابط RTL</span></div>
-  </div>
-  <div class="product-visual reveal">
-    <div class="visual-glow"></div><div class="app-window">
-      <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>دانلودر یوتیوب</span><span class="window-status">آماده دانلود</span></div>
-      <div class="window-body"><div class="mock-sidebar"><div class="mock-logo">▶</div><span class="active">↓</span><span>▤</span><span>◷</span><span>⚙</span></div>
-        <div class="mock-content"><div class="mock-heading"><div><small>مدیریت دانلودها</small><strong>صف دانلود</strong></div><span class="mock-add">+ افزودن لینک</span></div>
-          <div class="mock-input"><span>https://youtube.com/watch?v=...</span><span class="mock-paste">افزودن</span></div>
-          <div class="mock-download-card"><div class="mock-thumb">▶</div><div class="mock-file"><b>آموزش توسعه نرم‌افزار</b><small>MP4 · کیفیت 1080p</small><div class="progress-track"><i></i></div><small class="progress-caption">در حال دانلود · ۷۲٪</small></div><strong class="mock-percent">72%</strong></div>
-          <div class="mock-download-card second"><div class="mock-thumb audio">♫</div><div class="mock-file"><b>پلی‌لیست برنامه‌نویسی</b><small>۱۲ ویدیو · در صف انتظار</small><div class="progress-track muted"><i></i></div><small class="progress-caption">در انتظار نوبت</small></div><span class="queued">در صف</span></div>
-          <div class="mock-footer"><span>▣ ۱٫۴ GB دانلود شده</span><span>سرعت 4.8 MB/s</span></div>
-        </div>
-      </div>
-    </div><div class="floating-chip chip-top">ϟ صف هوشمند</div><div class="floating-chip chip-bottom">♢ ادامه خودکار</div>
-  </div>
-</section>
-<section class="stats-strip section-wrap reveal"><div><strong>4K</strong><span>پشتیبانی از کیفیت بالا</span></div><div><strong>MP4 / MKV</strong><span>قالب ویدیویی</span></div><div><strong>MP3 / M4A</strong><span>خروجی صوتی</span></div><div><strong>RTL</strong><span>رابط فارسی و راست‌چین</span></div></section>
+		<main id="top">
+			<section class="hero section-wrap">
+				<div class="hero-copy reveal">
+					<div class="eyebrow">
+						<span class="pulse-dot"></span> متن‌باز · دسکتاپ ·
+						فارسی‌محور
+					</div>
+					<h1>
+						دانلود ویدیوها،<br /><span class="gradient-text"
+							>بدون دردسر اضافه.</span
+						>
+					</h1>
+					<p class="hero-description">
+						یک دانلودر دسکتاپ برای YouTube؛ از یک ویدیو تا یک
+						پلی‌لیست کامل. صف هوشمند، کنترل کیفیت، زیرنویس و
+						تنظیمات حرفه‌ای، در یک رابط فارسی و ساده.
+					</p>
+					<div class="hero-actions">
+						<a
+							class="primary-button"
+							href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader/releases"
+							target="_blank"
+							rel="noopener"
+							>↓ دریافت نسخه‌ها <span>←</span></a
+						><a class="secondary-button" href="#onboarding"
+							>⌘ اجرا از سورس</a
+						>
+					</div>
+					<div class="hero-meta">
+						<span>♢ اجرای محلی</span><span>⌘ متن‌باز</span
+						><span>✦ رابط RTL</span>
+					</div>
+				</div>
+				<div class="product-visual reveal">
+					<div class="visual-glow"></div>
+					<div class="app-window">
+						<div class="window-top">
+							<div class="window-dots">
+								<i></i><i></i><i></i>
+							</div>
+							<span>دانلودر یوتیوب</span
+							><span class="window-status"
+								>آماده دانلود</span
+							>
+						</div>
+						<div class="window-body">
+							<div class="mock-sidebar">
+								<div class="mock-logo">▶</div>
+								<span class="active">↓</span
+								><span>▤</span><span>◷</span
+								><span>⚙</span>
+							</div>
+							<div class="mock-content">
+								<div class="mock-heading">
+									<div>
+										<small>مدیریت دانلودها</small
+										><strong>صف دانلود</strong>
+									</div>
+									<span class="mock-add"
+										>+ افزودن لینک</span
+									>
+								</div>
+								<div class="mock-input">
+									<span
+										>https://youtube.com/watch?v=...</span
+									><span class="mock-paste"
+										>افزودن</span
+									>
+								</div>
+								<div class="mock-download-card">
+									<div class="mock-thumb">▶</div>
+									<div class="mock-file">
+										<b>آموزش توسعه نرم‌افزار</b
+										><small
+											>MP4 · کیفیت 1080p</small
+										>
+										<div class="progress-track">
+											<i></i>
+										</div>
+										<small
+											class="progress-caption"
+											>در حال دانلود ·
+											۷۲٪</small
+										>
+									</div>
+									<strong class="mock-percent"
+										>72%</strong
+									>
+								</div>
+								<div class="mock-download-card second">
+									<div class="mock-thumb audio">
+										♫
+									</div>
+									<div class="mock-file">
+										<b>پلی‌لیست برنامه‌نویسی</b
+										><small
+											>۱۲ ویدیو · در صف
+											انتظار</small
+										>
+										<div
+											class="progress-track muted"
+										>
+											<i></i>
+										</div>
+										<small
+											class="progress-caption"
+											>در انتظار نوبت</small
+										>
+									</div>
+									<span class="queued">در صف</span>
+								</div>
+								<div class="mock-footer">
+									<span>▣ ۱٫۴ GB دانلود شده</span
+									><span>سرعت 4.8 MB/s</span>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="floating-chip chip-top">ϟ صف هوشمند</div>
+					<div class="floating-chip chip-bottom">
+						♢ ادامه خودکار
+					</div>
+				</div>
+			</section>
+			<section class="stats-strip section-wrap reveal">
+				<div>
+					<strong>4K</strong><span>پشتیبانی از کیفیت بالا</span>
+				</div>
+				<div>
+					<strong>MP4 / MKV</strong><span>قالب ویدیویی</span>
+				</div>
+				<div><strong>MP3 / M4A</strong><span>خروجی صوتی</span></div>
+				<div>
+					<strong>RTL</strong><span>رابط فارسی و راست‌چین</span>
+				</div>
+			</section>
 
-<section id="features" class="section-wrap content-section"><div class="section-heading reveal"><span class="section-kicker">امکانات برنامه</span><h2>همه‌چیز برای یک دانلود <span class="gradient-text">کنترل‌شده</span></h2><p>از انتخاب ویدیو تا مدیریت صف و فایل خروجی؛ جزئیات مهم در دسترس شماست.</p></div>
-<div class="feature-grid">
-<article class="feature-card reveal"><div class="feature-icon">▤</div><h3>مدیریت هوشمند پلی‌لیست</h3><p>مشاهده اطلاعات پلی‌لیست، جستجو، انتخاب بازه، انتخاب معکوس و دانلود همه یا موارد انتخاب‌شده؛ با پوشه جداگانه برای هر پلی‌لیست.</p><span class="card-index">۰۱</span></article>
-<article class="feature-card reveal"><div class="feature-icon">☷</div><h3>کنترل کامل کیفیت و فرمت</h3><p>انتخاب کیفیت ویدیو تا 4K، خروجی MP4 یا MKV و دریافت صدا به‌صورت MP3، M4A یا Opus.</p><span class="card-index">۰۲</span></article>
-<article class="feature-card reveal"><div class="feature-icon">ϟ</div><h3>صف دانلود قابل بازیابی</h3><p>نمایش پیشرفت، سرعت و زمان باقی‌مانده؛ نگهداری کارهای ناتمام پس از بستن برنامه و ادامه از فایل موقت در صورت امکان.</p><span class="card-index">۰۳</span></article>
-<article class="feature-card reveal"><div class="feature-icon">♢</div><h3>مدیریت کوکی و محدودیت یوتیوب</h3><p>استفاده از کوکی مرورگر یا فایل کوکی، تست اتصال و مکث/ادامه خودکار صف هنگام مواجهه با محدودیت.</p><span class="card-index">۰۴</span></article>
-<article class="feature-card reveal"><div class="feature-icon">♫</div><h3>زیرنویس و فایل صوتی</h3><p>دریافت زیرنویس دستی یا خودکار با فرمت SRT و VTT و امکان دانلود صوت به‌صورت مستقل.</p><span class="card-index">۰۵</span></article>
-<article class="feature-card reveal"><div class="feature-icon">◷</div><h3>تاریخچه دانلودها</h3><p>دسترسی به دانلودهای قبلی، باز کردن محل ذخیره فایل و اجرای دوباره دانلود.</p><span class="card-index">۰۶</span></article>
-<article class="feature-card reveal"><div class="feature-icon">⚙</div><h3>تنظیمات ذخیره و عملکرد</h3><p>انتخاب پوشه خروجی، تعداد دانلود هم‌زمان، فاصله بین درخواست‌ها و محدودیت سرعت.</p><span class="card-index">۰۷</span></article>
-<article class="feature-card reveal"><div class="feature-icon">☼</div><h3>تجربه کاربری فارسی</h3><p>رابط راست‌چین با فونت وزیرمتن، پوسته روشن و تاریک، اعلان دسکتاپ و نوار پیشرفت Taskbar.</p><span class="card-index">۰۸</span></article>
-</div></section>
+			<section id="features" class="section-wrap content-section">
+				<div class="section-heading reveal">
+					<span class="section-kicker">امکانات برنامه</span>
+					<h2>
+						همه‌چیز برای یک دانلود
+						<span class="gradient-text">کنترل‌شده</span>
+					</h2>
+					<p>
+						از انتخاب ویدیو تا مدیریت صف و فایل خروجی؛ جزئیات
+						مهم در دسترس شماست.
+					</p>
+				</div>
+				<div class="feature-grid">
+					<article class="feature-card reveal">
+						<div class="feature-icon">▤</div>
+						<h3>مدیریت هوشمند پلی‌لیست</h3>
+						<p>
+							مشاهده اطلاعات پلی‌لیست، جستجو، انتخاب بازه،
+							انتخاب معکوس و دانلود همه یا موارد
+							انتخاب‌شده؛ با پوشه جداگانه برای هر پلی‌لیست.
+						</p>
+						<span class="card-index">۰۱</span>
+					</article>
+					<article class="feature-card reveal">
+						<div class="feature-icon">☷</div>
+						<h3>کنترل کامل کیفیت و فرمت</h3>
+						<p>
+							انتخاب کیفیت ویدیو تا 4K، خروجی MP4 یا MKV و
+							دریافت صدا به‌صورت MP3، M4A یا Opus.
+						</p>
+						<span class="card-index">۰۲</span>
+					</article>
+					<article class="feature-card reveal">
+						<div class="feature-icon">ϟ</div>
+						<h3>صف دانلود قابل بازیابی</h3>
+						<p>
+							نمایش پیشرفت، سرعت و زمان باقی‌مانده؛ نگهداری
+							کارهای ناتمام پس از بستن برنامه و ادامه از
+							فایل موقت در صورت امکان.
+						</p>
+						<span class="card-index">۰۳</span>
+					</article>
+					<article class="feature-card reveal">
+						<div class="feature-icon">♢</div>
+						<h3>مدیریت کوکی و محدودیت یوتیوب</h3>
+						<p>
+							استفاده از کوکی مرورگر یا فایل کوکی، تست
+							اتصال و مکث/ادامه خودکار صف هنگام مواجهه با
+							محدودیت.
+						</p>
+						<span class="card-index">۰۴</span>
+					</article>
+					<article class="feature-card reveal">
+						<div class="feature-icon">♫</div>
+						<h3>زیرنویس و فایل صوتی</h3>
+						<p>
+							دریافت زیرنویس دستی یا خودکار با فرمت SRT و
+							VTT و امکان دانلود صوت به‌صورت مستقل.
+						</p>
+						<span class="card-index">۰۵</span>
+					</article>
+					<article class="feature-card reveal">
+						<div class="feature-icon">◷</div>
+						<h3>تاریخچه دانلودها</h3>
+						<p>
+							دسترسی به دانلودهای قبلی، باز کردن محل ذخیره
+							فایل و اجرای دوباره دانلود.
+						</p>
+						<span class="card-index">۰۶</span>
+					</article>
+					<article class="feature-card reveal">
+						<div class="feature-icon">⚙</div>
+						<h3>تنظیمات ذخیره و عملکرد</h3>
+						<p>
+							انتخاب پوشه خروجی، تعداد دانلود هم‌زمان،
+							فاصله بین درخواست‌ها و محدودیت سرعت.
+						</p>
+						<span class="card-index">۰۷</span>
+					</article>
+					<article class="feature-card reveal">
+						<div class="feature-icon">☼</div>
+						<h3>تجربه کاربری فارسی</h3>
+						<p>
+							رابط راست‌چین با فونت وزیرمتن، پوسته روشن و
+							تاریک، اعلان دسکتاپ و نوار پیشرفت Taskbar.
+						</p>
+						<span class="card-index">۰۸</span>
+					</article>
+				</div>
+			</section>
 
-<section id="onboarding" class="section-wrap content-section onboarding-section"><div class="section-heading reveal"><span class="section-kicker">شروع به کار</span><h2>در چند قدم، <span class="gradient-text">آماده اجرا</span></h2><p>برای اجرای نسخه توسعه، Node.js و ابزارهای رسانه‌ای موردنیاز را نصب کنید.</p></div>
-<div class="onboarding-layout"><div class="steps-list reveal">
-<div class="step-item"><span class="step-number">۰۱</span><div><b>پیش‌نیازها را نصب کنید</b><small>Node.js 22+، yt-dlp و FFmpeg</small></div><span>✓</span></div>
-<div class="step-item"><span class="step-number">۰۲</span><div><b>مخزن را دریافت کنید</b><small>کلون کردن Repository از GitHub</small></div><span>✓</span></div>
-<div class="step-item"><span class="step-number">۰۳</span><div><b>وابستگی‌های Node.js را نصب کنید</b><small>اجرای npm install در ریشه پروژه</small></div><span>✓</span></div>
-<div class="step-item"><span class="step-number">۰۴</span><div><b>برنامه را اجرا کنید</b><small>اجرای npm start برای باز شدن برنامه</small></div><span>✓</span></div>
-</div>
-<div class="terminal-card reveal"><div class="terminal-head"><div class="window-dots"><i></i><i></i><i></i></div><span>Terminal · PowerShell</span><span class="terminal-live">دستورات اجرا</span></div><div class="terminal-body">
-<div class="command-block"><div class="command-title">۱. دریافت کد پروژه</div><div class="command-line"><code>git clone https://github.com/MahdiMohammadi-dev/Youtube-Downloader.git</code><button class="copy-button" data-copy="git clone https://github.com/MahdiMohammadi-dev/Youtube-Downloader.git" aria-label="کپی دستور">▢</button></div></div>
-<div class="command-block"><div class="command-title">۲. ورود به پوشه پروژه</div><div class="command-line"><code>cd Youtube-Downloader</code><button class="copy-button" data-copy="cd Youtube-Downloader" aria-label="کپی دستور">▢</button></div></div>
-<div class="command-block"><div class="command-title">۳. نصب وابستگی‌ها</div><div class="command-line"><code>npm install</code><button class="copy-button" data-copy="npm install" aria-label="کپی دستور">▢</button></div></div>
-<div class="command-block"><div class="command-title">۴. اجرای برنامه</div><div class="command-line"><code>npm start</code><button class="copy-button" data-copy="npm start" aria-label="کپی دستور">▢</button></div></div>
-</div><div class="terminal-foot"><span><span class="green-dot"></span> آماده اجرا</span><small>دستورات را به‌ترتیب اجرا کنید</small></div></div></div>
-<div class="note-box">ⓘ <p><b>نکته:</b> دستورهای بالا را در پوشه اصلی پروژه اجرا کنید؛ همان پوشه‌ای که فایل <code>package.json</code> برنامه دسکتاپ قرار دارد. وب‌سایت در پوشه جداگانه <code>website/</code> قرار می‌گیرد و برای اجرا به Node.js یا ابزار Build نیاز ندارد.</p></div>
-</section>
+			<section
+				id="onboarding"
+				class="section-wrap content-section onboarding-section"
+			>
+				<div class="section-heading reveal">
+					<span class="section-kicker">شروع به کار</span>
+					<h2>
+						در چند قدم،
+						<span class="gradient-text">آماده اجرا</span>
+					</h2>
+					<p>
+						برای اجرای نسخه توسعه، Node.js و ابزارهای رسانه‌ای
+						موردنیاز را نصب کنید.
+					</p>
+				</div>
+				<div class="onboarding-layout">
+					<div class="steps-list reveal">
+						<div class="step-item">
+							<span class="step-number">۰۱</span>
+							<div>
+								<b>پیش‌نیازها را نصب کنید</b
+								><small
+									>Node.js 22+، yt-dlp و
+									FFmpeg</small
+								>
+							</div>
+							<span>✓</span>
+						</div>
+						<div class="step-item">
+							<span class="step-number">۰۲</span>
+							<div>
+								<b>مخزن را دریافت کنید</b
+								><small
+									>کلون کردن Repository از
+									GitHub</small
+								>
+							</div>
+							<span>✓</span>
+						</div>
+						<div class="step-item">
+							<span class="step-number">۰۳</span>
+							<div>
+								<b>وابستگی‌های Node.js را نصب کنید</b
+								><small
+									>اجرای npm install در ریشه
+									پروژه</small
+								>
+							</div>
+							<span>✓</span>
+						</div>
+						<div class="step-item">
+							<span class="step-number">۰۴</span>
+							<div>
+								<b>برنامه را اجرا کنید</b
+								><small
+									>اجرای npm start برای باز شدن
+									برنامه</small
+								>
+							</div>
+							<span>✓</span>
+						</div>
+					</div>
+					<div class="terminal-card reveal">
+						<div class="terminal-head">
+							<div class="window-dots">
+								<i></i><i></i><i></i>
+							</div>
+							<span>Terminal · PowerShell</span
+							><span class="terminal-live"
+								>دستورات اجرا</span
+							>
+						</div>
+						<div class="terminal-body">
+							<div class="command-block">
+								<div class="command-title">
+									۱. دریافت کد پروژه
+								</div>
+								<div class="command-line">
+									<code
+										>git clone
+										https://github.com/MahdiMohammadi-dev/Youtube-Downloader.git</code
+									><button
+										class="copy-button"
+										data-copy="git clone https://github.com/MahdiMohammadi-dev/Youtube-Downloader.git"
+										aria-label="کپی دستور"
+									>
+										▢
+									</button>
+								</div>
+							</div>
+							<div class="command-block">
+								<div class="command-title">
+									۲. ورود به پوشه پروژه
+								</div>
+								<div class="command-line">
+									<code>cd Youtube-Downloader</code
+									><button
+										class="copy-button"
+										data-copy="cd Youtube-Downloader"
+										aria-label="کپی دستور"
+									>
+										▢
+									</button>
+								</div>
+							</div>
+							<div class="command-block">
+								<div class="command-title">
+									۳. نصب وابستگی‌ها
+								</div>
+								<div class="command-line">
+									<code>npm install</code
+									><button
+										class="copy-button"
+										data-copy="npm install"
+										aria-label="کپی دستور"
+									>
+										▢
+									</button>
+								</div>
+							</div>
+							<div class="command-block">
+								<div class="command-title">
+									۴. اجرای برنامه
+								</div>
+								<div class="command-line">
+									<code>npm start</code
+									><button
+										class="copy-button"
+										data-copy="npm start"
+										aria-label="کپی دستور"
+									>
+										▢
+									</button>
+								</div>
+							</div>
+						</div>
+						<div class="terminal-foot">
+							<span
+								><span class="green-dot"></span> آماده
+								اجرا</span
+							><small>دستورات را به‌ترتیب اجرا کنید</small>
+						</div>
+					</div>
+				</div>
+				<div class="note-box">
+					ⓘ
+					<p>
+						<b>نکته:</b> دستورهای بالا را در پوشه اصلی پروژه
+						اجرا کنید؛ همان پوشه‌ای که فایل
+						<code>package.json</code> برنامه دسکتاپ قرار دارد.
+						وب‌سایت در پوشه جداگانه <code>website/</code> قرار
+						می‌گیرد و برای اجرا به Node.js یا ابزار Build نیاز
+						ندارد.
+					</p>
+				</div>
+			</section>
 
-<section id="tools" class="section-wrap content-section"><div class="section-heading reveal"><span class="section-kicker">موتورهای دانلود</span><h2>نقش <span class="gradient-text">yt-dlp و FFmpeg</span> چیست؟</h2><p>این دو ابزار بخش اصلی پردازش رسانه را بر عهده دارند؛ برنامه دسکتاپ رابط گرافیکی و مدیریت صف را فراهم می‌کند.</p></div>
-<div class="tool-grid"><article class="tool-card reveal"><div class="tool-symbol ytdlp">yt</div><div><h3>yt-dlp</h3><p>ابزار خط فرمان برای استخراج اطلاعات و دریافت ویدیو، صدا، فرمت‌ها و زیرنویس از YouTube. برنامه از طریق فرایندهای سیستم‌عامل آن را اجرا می‌کند.</p><a href="https://github.com/yt-dlp/yt-dlp" target="_blank" rel="noopener">مستندات و دریافت yt-dlp ↗</a></div></article>
-<article class="tool-card reveal"><div class="tool-symbol ffmpeg">ff</div><div><h3>FFmpeg</h3><p>مجموعه ابزار پردازش چندرسانه‌ای برای ادغام جریان‌های جداگانه صوت و تصویر، تبدیل فرمت و عملیات مرتبط با خروجی.</p><a href="https://ffmpeg.org/download.html" target="_blank" rel="noopener">دریافت FFmpeg ↗</a></div></article></div>
-<div class="install-panel reveal"><div><b>نصب سریع در ویندوز</b><small>در صورت نصب بودن winget، این دستورات را در ترمینال اجرا کنید.</small></div><div class="install-commands"><code>winget install yt-dlp.yt-dlp</code><code>winget install Gyan.FFmpeg.Shared</code></div></div>
-<div class="install-panel secondary-install reveal"><div><b>macOS و Linux</b><small>روش نصب به توزیع و package manager شما بستگی دارد.</small></div><div class="install-commands"><code>brew install yt-dlp ffmpeg</code><code>sudo apt install ffmpeg</code><code>python3 -m pip install --user -U yt-dlp</code></div></div>
-</section>
+			<section id="tools" class="section-wrap content-section">
+				<div class="section-heading reveal">
+					<span class="section-kicker">موتورهای دانلود</span>
+					<h2>
+						نقش
+						<span class="gradient-text">yt-dlp و FFmpeg</span>
+						چیست؟
+					</h2>
+					<p>
+						این دو ابزار بخش اصلی پردازش رسانه را بر عهده
+						دارند؛ برنامه دسکتاپ رابط گرافیکی و مدیریت صف را
+						فراهم می‌کند.
+					</p>
+				</div>
+				<div class="tool-grid">
+					<article class="tool-card reveal">
+						<div class="tool-symbol ytdlp">yt</div>
+						<div>
+							<h3>yt-dlp</h3>
+							<p>
+								ابزار خط فرمان برای استخراج اطلاعات و
+								دریافت ویدیو، صدا، فرمت‌ها و زیرنویس از
+								YouTube. برنامه از طریق فرایندهای
+								سیستم‌عامل آن را اجرا می‌کند.
+							</p>
+							<a
+								href="https://github.com/yt-dlp/yt-dlp"
+								target="_blank"
+								rel="noopener"
+								>مستندات و دریافت yt-dlp ↗</a
+							>
+						</div>
+					</article>
+					<article class="tool-card reveal">
+						<div class="tool-symbol ffmpeg">ff</div>
+						<div>
+							<h3>FFmpeg</h3>
+							<p>
+								مجموعه ابزار پردازش چندرسانه‌ای برای
+								ادغام جریان‌های جداگانه صوت و تصویر،
+								تبدیل فرمت و عملیات مرتبط با خروجی.
+							</p>
+							<a
+								href="https://ffmpeg.org/download.html"
+								target="_blank"
+								rel="noopener"
+								>دریافت FFmpeg ↗</a
+							>
+						</div>
+					</article>
+				</div>
+				<div class="install-panel reveal">
+					<div>
+						<b>نصب سریع در ویندوز</b
+						><small
+							>در صورت نصب بودن winget، این دستورات را در
+							ترمینال اجرا کنید.</small
+						>
+					</div>
+					<div class="install-commands">
+						<code>winget install yt-dlp.yt-dlp</code
+						><code>winget install Gyan.FFmpeg.Shared</code>
+					</div>
+				</div>
+				<div class="install-panel secondary-install reveal">
+					<div>
+						<b>macOS و Linux</b
+						><small
+							>روش نصب به توزیع و package manager شما بستگی
+							دارد.</small
+						>
+					</div>
+					<div class="install-commands">
+						<code>brew install yt-dlp ffmpeg</code
+						><code>sudo apt install ffmpeg</code
+						><code
+							>python3 -m pip install --user -U
+							yt-dlp</code
+						>
+					</div>
+				</div>
+			</section>
 
-<section id="troubleshooting" class="section-wrap content-section"><div class="section-heading reveal"><span class="section-kicker">راهنمای رفع مشکل</span><h2>اگر چیزی درست پیش نرفت، <span class="gradient-text">از اینجا شروع کن</span></h2><p>بیشتر خطاهای زمان اجرا به نصب ابزارها، مسیر فایل‌ها یا محدودیت‌های موقت YouTube مربوط‌اند.</p></div>
-<div class="trouble-table reveal">
-<div class="trouble-row"><b>ⓘ yt-dlp پیدا نمی‌شود</b><p>در تنظیمات ← موتور دانلود مسیر yt-dlp را مشخص کنید یا مطمئن شوید در PATH قرار دارد. سپس نسخه و وضعیت ابزار را بررسی کنید.</p></div>
-<div class="trouble-row"><b>ⓘ FFmpeg پیدا نمی‌شود</b><p>FFmpeg را نصب کنید یا مسیر فایل اجرایی آن را در تنظیمات موتور دانلود وارد کنید. دستور <code>ffmpeg -version</code> باید در ترمینال پاسخ دهد.</p></div>
-<div class="trouble-row"><b>ⓘ Sign in to confirm you're not a bot</b><p>در تنظیمات از کوکی مرورگر استفاده کنید؛ در مرورگر انتخاب‌شده وارد YouTube باشید. Firefox را امتحان کنید و در صورت نیاز کمی صبر کنید.</p></div>
-<div class="trouble-row"><b>ⓘ Could not copy cookie database</b><p>مرورگر را کاملاً ببندید تا دیتابیس کوکی آزاد شود؛ اگر مشکل ادامه داشت از Firefox یا فایل کوکی معتبر استفاده کنید.</p></div>
-<div class="trouble-row"><b>ⓘ خطای 403 یا خطای استخراج فرمت</b><p>yt-dlp را به‌روزرسانی کنید، اتصال را بررسی کنید و در صورت نیاز کوکی تازه بگیرید. این خطا ممکن است به تغییرات سمت YouTube مربوط باشد.</p></div>
-<div class="trouble-row"><b>ⓘ npm install با خطا متوقف می‌شود</b><p>نسخه Node.js را با <code>node -v</code> بررسی کنید (نسخه ۲۲ یا جدیدتر)، اتصال اینترنت و دسترسی پوشه را بررسی و سپس <code>npm install</code> را دوباره اجرا کنید.</p></div>
-</div>
-<div class="cleanup-card reveal"><div class="cleanup-icon">⟳</div><div><h3>پاک‌سازی و نصب مجدد ابزارها</h3><p>اگر نصب yt-dlp یا FFmpeg خراب شده یا نسخه قدیمی مشکل ایجاد می‌کند، ابتدا برنامه را ببندید. ابزار را از همان روشی که نصب کرده‌اید حذف و دوباره نصب کنید؛ سپس مسیر آن را در تنظیمات بررسی کنید. برای نصب مجدد وابستگی‌های Node.js نیز پوشه <code>node_modules</code> و فایل <code>package-lock.json</code> را بدون دلیل حذف نکنید؛ ابتدا <code>npm ci</code> را امتحان کنید. در صورت نیاز به نصب کاملاً تازه، پس از تهیه نسخه پشتیبان از تغییرات، <code>node_modules</code> را حذف و <code>npm install</code> را اجرا کنید.</p></div></div>
-</section>
+			<section
+				id="troubleshooting"
+				class="section-wrap content-section"
+			>
+				<div class="section-heading reveal">
+					<span class="section-kicker">راهنمای رفع مشکل</span>
+					<h2>
+						اگر چیزی درست پیش نرفت،
+						<span class="gradient-text"
+							>از اینجا شروع کن</span
+						>
+					</h2>
+					<p>
+						بیشتر خطاهای زمان اجرا به نصب ابزارها، مسیر
+						فایل‌ها یا محدودیت‌های موقت YouTube مربوط‌اند.
+					</p>
+				</div>
+				<div class="trouble-table reveal">
+					<div class="trouble-row">
+						<b>ⓘ yt-dlp پیدا نمی‌شود</b>
+						<p>
+							در تنظیمات ← موتور دانلود مسیر yt-dlp را مشخص
+							کنید یا مطمئن شوید در PATH قرار دارد. سپس
+							نسخه و وضعیت ابزار را بررسی کنید.
+						</p>
+					</div>
+					<div class="trouble-row">
+						<b>ⓘ FFmpeg پیدا نمی‌شود</b>
+						<p>
+							FFmpeg را نصب کنید یا مسیر فایل اجرایی آن را
+							در تنظیمات موتور دانلود وارد کنید. دستور
+							<code>ffmpeg -version</code> باید در ترمینال
+							پاسخ دهد.
+						</p>
+					</div>
+					<div class="trouble-row">
+						<b>ⓘ Sign in to confirm you're not a bot</b>
+						<p>
+							در تنظیمات از کوکی مرورگر استفاده کنید؛ در
+							مرورگر انتخاب‌شده وارد YouTube باشید. Firefox
+							را امتحان کنید و در صورت نیاز کمی صبر کنید.
+						</p>
+					</div>
+					<div class="trouble-row">
+						<b>ⓘ Could not copy cookie database</b>
+						<p>
+							مرورگر را کاملاً ببندید تا دیتابیس کوکی آزاد
+							شود؛ اگر مشکل ادامه داشت از Firefox یا فایل
+							کوکی معتبر استفاده کنید.
+						</p>
+					</div>
+					<div class="trouble-row">
+						<b>ⓘ خطای 403 یا خطای استخراج فرمت</b>
+						<p>
+							yt-dlp را به‌روزرسانی کنید، اتصال را بررسی
+							کنید و در صورت نیاز کوکی تازه بگیرید. این خطا
+							ممکن است به تغییرات سمت YouTube مربوط باشد.
+						</p>
+					</div>
+					<div class="trouble-row">
+						<b>ⓘ npm install با خطا متوقف می‌شود</b>
+						<p>
+							نسخه Node.js را با <code>node -v</code> بررسی
+							کنید (نسخه ۲۲ یا جدیدتر)، اتصال اینترنت و
+							دسترسی پوشه را بررسی و سپس
+							<code>npm install</code> را دوباره اجرا کنید.
+						</p>
+					</div>
+				</div>
+				<div class="cleanup-card reveal">
+					<div class="cleanup-icon">⟳</div>
+					<div>
+						<h3>پاک‌سازی و نصب مجدد ابزارها</h3>
+						<p>
+							اگر نصب yt-dlp یا FFmpeg خراب شده یا نسخه
+							قدیمی مشکل ایجاد می‌کند، ابتدا برنامه را
+							ببندید. ابزار را از همان روشی که نصب کرده‌اید
+							حذف و دوباره نصب کنید؛ سپس مسیر آن را در
+							تنظیمات بررسی کنید. برای نصب مجدد وابستگی‌های
+							Node.js نیز پوشه <code>node_modules</code> و
+							فایل <code>package-lock.json</code> را بدون
+							دلیل حذف نکنید؛ ابتدا <code>npm ci</code> را
+							امتحان کنید. در صورت نیاز به نصب کاملاً تازه،
+							پس از تهیه نسخه پشتیبان از تغییرات،
+							<code>node_modules</code> را حذف و
+							<code>npm install</code> را اجرا کنید.
+						</p>
+					</div>
+				</div>
+			</section>
 
-<section id="faq" class="section-wrap content-section faq-section"><div class="section-heading reveal"><span class="section-kicker">سؤالات پرتکرار</span><h2>پاسخ سؤال‌های <span class="gradient-text">مهم</span></h2></div>
-<div class="faq-list reveal">
-<article class="faq-item expanded"><button class="faq-question" aria-expanded="true">برای اجرای پروژه به چه نسخه‌ای از Node.js نیاز دارم؟ <span>⌄</span></button><p>نسخه ۲۲ یا جدیدتر Node.js توصیه و در مستندات پروژه به‌عنوان پیش‌نیاز اعلام شده است. پس از نصب، با <code>node -v</code> نسخه را بررسی کنید.</p></article>
-<article class="faq-item"><button class="faq-question" aria-expanded="false">آیا نصب FFmpeg و yt-dlp الزامی است؟ <span>⌄</span></button><p>بله، برنامه برای دریافت و پردازش رسانه به yt-dlp و برای ادغام جریان‌های صوتی/تصویری و برخی تبدیل‌ها به FFmpeg نیاز دارد. آن‌ها باید در PATH سیستم باشند یا مسیرشان در تنظیمات برنامه مشخص شود.</p></article>
-<article class="faq-item"><button class="faq-question" aria-expanded="false">چرا خطای Sign in to confirm you're not a bot می‌بینم؟ <span>⌄</span></button><p>در تنظیمات، بخش رفع خطای بررسی ربات، گزینه استفاده از کوکی مرورگر را فعال کنید؛ در مرورگر انتخابی وارد YouTube باشید. Firefox معمولاً گزینه مطمئن‌تری است. هیچ روشی رفع دائمی محدودیت را تضمین نمی‌کند.</p></article>
-<article class="faq-item"><button class="faq-question" aria-expanded="false">چرا برنامه مرورگر را برای خواندن کوکی باز نمی‌کند؟ <span>⌄</span></button><p>مرورگر را کاملاً ببندید و دوباره تست کنید. بعضی نسخه‌های Chrome، Edge و Brave دیتابیس کوکی را قفل یا رمزنگاری می‌کنند؛ در صورت تداوم مشکل Firefox را امتحان کنید.</p></article>
-<article class="faq-item"><button class="faq-question" aria-expanded="false">چطور yt-dlp یا FFmpeg را به‌روزرسانی کنم؟ <span>⌄</span></button><p>ابتدا از بخش تنظیمات ← موتور دانلود، وضعیت و نسخه ابزار را بررسی کنید و در صورت پشتیبانی از گزینه Update استفاده کنید. در غیر این صورت ابزار را از روش نصب سیستم‌عامل خود به‌روزرسانی و مسیر آن را دوباره بررسی کنید.</p></article>
-<article class="faq-item"><button class="faq-question" aria-expanded="false">چرا دانلود با خطای 403 یا خطای فرمت متوقف می‌شود؟ <span>⌄</span></button><p>نسخه yt-dlp را به‌روز کنید، چند دقیقه بعد دوباره امتحان کنید و در صورت نیاز کوکی تازه مرورگر را فعال کنید. تغییرات سمت YouTube ممکن است موقتاً روی استخراج فرمت‌ها اثر بگذارد.</p></article>
-<article class="faq-item"><button class="faq-question" aria-expanded="false">آیا برنامه روی macOS و Linux هم قابل اجراست؟ <span>⌄</span></button><p>پروژه با تنظیمات بسته‌بندی Windows، macOS و Linux تعریف شده است؛ با این حال نصب و دسترسی به yt-dlp و FFmpeg در هر سیستم‌عامل باید جداگانه بررسی شود.</p></article>
-</div></section>
+			<section
+				id="faq"
+				class="section-wrap content-section faq-section"
+			>
+				<div class="section-heading reveal">
+					<span class="section-kicker">سؤالات پرتکرار</span>
+					<h2>
+						پاسخ سؤال‌های
+						<span class="gradient-text">مهم</span>
+					</h2>
+				</div>
+				<div class="faq-list reveal">
+					<article class="faq-item expanded">
+						<button class="faq-question" aria-expanded="true">
+							برای اجرای پروژه به چه نسخه‌ای از Node.js
+							نیاز دارم؟ <span>⌄</span>
+						</button>
+						<p>
+							نسخه ۲۲ یا جدیدتر Node.js توصیه و در مستندات
+							پروژه به‌عنوان پیش‌نیاز اعلام شده است. پس از
+							نصب، با <code>node -v</code> نسخه را بررسی
+							کنید.
+						</p>
+					</article>
+					<article class="faq-item">
+						<button
+							class="faq-question"
+							aria-expanded="false"
+						>
+							آیا نصب FFmpeg و yt-dlp الزامی است؟
+							<span>⌄</span>
+						</button>
+						<p>
+							بله، برنامه برای دریافت و پردازش رسانه به
+							yt-dlp و برای ادغام جریان‌های صوتی/تصویری و
+							برخی تبدیل‌ها به FFmpeg نیاز دارد. آن‌ها باید
+							در PATH سیستم باشند یا مسیرشان در تنظیمات
+							برنامه مشخص شود.
+						</p>
+					</article>
+					<article class="faq-item">
+						<button
+							class="faq-question"
+							aria-expanded="false"
+						>
+							چرا خطای Sign in to confirm you're not a bot
+							می‌بینم؟ <span>⌄</span>
+						</button>
+						<p>
+							در تنظیمات، بخش رفع خطای بررسی ربات، گزینه
+							استفاده از کوکی مرورگر را فعال کنید؛ در
+							مرورگر انتخابی وارد YouTube باشید. Firefox
+							معمولاً گزینه مطمئن‌تری است. هیچ روشی رفع
+							دائمی محدودیت را تضمین نمی‌کند.
+						</p>
+					</article>
+					<article class="faq-item">
+						<button
+							class="faq-question"
+							aria-expanded="false"
+						>
+							چرا برنامه مرورگر را برای خواندن کوکی باز
+							نمی‌کند؟ <span>⌄</span>
+						</button>
+						<p>
+							مرورگر را کاملاً ببندید و دوباره تست کنید.
+							بعضی نسخه‌های Chrome، Edge و Brave دیتابیس
+							کوکی را قفل یا رمزنگاری می‌کنند؛ در صورت
+							تداوم مشکل Firefox را امتحان کنید.
+						</p>
+					</article>
+					<article class="faq-item">
+						<button
+							class="faq-question"
+							aria-expanded="false"
+						>
+							چطور yt-dlp یا FFmpeg را به‌روزرسانی کنم؟
+							<span>⌄</span>
+						</button>
+						<p>
+							ابتدا از بخش تنظیمات ← موتور دانلود، وضعیت و
+							نسخه ابزار را بررسی کنید و در صورت پشتیبانی
+							از گزینه Update استفاده کنید. در غیر این صورت
+							ابزار را از روش نصب سیستم‌عامل خود
+							به‌روزرسانی و مسیر آن را دوباره بررسی کنید.
+						</p>
+					</article>
+					<article class="faq-item">
+						<button
+							class="faq-question"
+							aria-expanded="false"
+						>
+							چرا دانلود با خطای 403 یا خطای فرمت متوقف
+							می‌شود؟ <span>⌄</span>
+						</button>
+						<p>
+							نسخه yt-dlp را به‌روز کنید، چند دقیقه بعد
+							دوباره امتحان کنید و در صورت نیاز کوکی تازه
+							مرورگر را فعال کنید. تغییرات سمت YouTube ممکن
+							است موقتاً روی استخراج فرمت‌ها اثر بگذارد.
+						</p>
+					</article>
+					<article class="faq-item">
+						<button
+							class="faq-question"
+							aria-expanded="false"
+						>
+							آیا برنامه روی macOS و Linux هم قابل اجراست؟
+							<span>⌄</span>
+						</button>
+						<p>
+							پروژه با تنظیمات بسته‌بندی Windows، macOS و
+							Linux تعریف شده است؛ با این حال نصب و دسترسی
+							به yt-dlp و FFmpeg در هر سیستم‌عامل باید
+							جداگانه بررسی شود.
+						</p>
+					</article>
+				</div>
+			</section>
 
-<section class="final-cta section-wrap reveal"><div class="cta-orb">↓</div><span class="section-kicker">آماده‌ای شروع کنی؟</span><h2>کد را بررسی کن، اجرا کن،<br><span class="gradient-text">و مشارکت کن.</span></h2><p>پروژه متن‌باز است. سورس را ببین، نسخه‌های منتشرشده را بررسی کن یا برای گزارش مشکل و پیشنهاد قابلیت جدید Issue ثبت کن.</p><div class="hero-actions centered"><a class="primary-button" href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader" target="_blank" rel="noopener">⌘ مشاهده Repository <span>←</span></a><a class="secondary-button" href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader/issues" target="_blank" rel="noopener">گزارش مشکل ↗</a></div></section>
-</main>
-<footer class="site-footer section-wrap"><a class="brand footer-brand" href="#top"><span class="brand-mark">↓</span><span><b>YouTube Downloader</b><small>ساخته‌شده با Electron و yt-dlp</small></span></a><p>فقط محتوایی را دانلود کنید که مالک آن هستید یا اجازه دانلودش را دارید؛ قوانین YouTube و کپی‌رایت را رعایت کنید.</p><div><a href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader" target="_blank" rel="noopener">⌘ GitHub</a><a href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader/blob/main/LICENSE" target="_blank" rel="noopener">مجوز MIT</a><a href="#top">↑ بازگشت به بالا</a></div><small class="copyright">© <span id="year"></span> Mahdi Mohammadi · متن‌باز تحت مجوز MIT</small></footer>
-</body></html>
+			<section class="final-cta section-wrap reveal">
+				<div class="cta-orb">↓</div>
+				<span class="section-kicker">آماده‌ای شروع کنی؟</span>
+				<h2>
+					کد را بررسی کن، اجرا کن،<br /><span
+						class="gradient-text"
+						>و مشارکت کن.</span
+					>
+				</h2>
+				<p>
+					پروژه متن‌باز است. سورس را ببین، نسخه‌های منتشرشده را
+					بررسی کن یا برای گزارش مشکل و پیشنهاد قابلیت جدید Issue
+					ثبت کن.
+				</p>
+				<div class="hero-actions centered">
+					<a
+						class="primary-button"
+						href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader"
+						target="_blank"
+						rel="noopener"
+						>⌘ مشاهده Repository <span>←</span></a
+					><a
+						class="secondary-button"
+						href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader/issues"
+						target="_blank"
+						rel="noopener"
+						>گزارش مشکل ↗</a
+					>
+				</div>
+			</section>
+		</main>
+		<footer class="site-footer section-wrap">
+			<a class="brand footer-brand" href="#top"
+				><span class="brand-mark">↓</span
+				><span
+					><b>YouTube Downloader</b
+					><small>ساخته‌شده با Electron و yt-dlp</small></span
+				></a
+			>
+			<p>
+				فقط محتوایی را دانلود کنید که مالک آن هستید یا اجازه دانلودش
+				را دارید؛ قوانین YouTube و کپی‌رایت را رعایت کنید.
+			</p>
+			<div>
+				<a
+					href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader"
+					target="_blank"
+					rel="noopener"
+					>⌘ GitHub</a
+				><a
+					href="https://github.com/MahdiMohammadi-dev/Youtube-Downloader/blob/main/LICENSE"
+					target="_blank"
+					rel="noopener"
+					>مجوز MIT</a
+				><a href="#top">↑ بازگشت به بالا</a>
+			</div>
+			<small class="copyright"
+				>© <span id="year"></span> Mahdi Mohammadi · متن‌باز تحت
+				مجوز MIT</small
+			>
+		</footer>
+	</body>
+</html>
