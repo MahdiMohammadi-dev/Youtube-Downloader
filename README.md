@@ -24,6 +24,10 @@
 
 ---
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/876803d2-3ef4-4836-9a33-c52ef32c3868" />
+<img width="1920" height="0180" alt="image" src="https://github.com/user-attachments/assets/a960a220-6327-4169-9181-9ea1ad6cd9e0" />
+
+
 # 🇬🇧 English
 
 ## ✨ Highlights
